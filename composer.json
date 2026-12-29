@@ -20,7 +20,6 @@
     },
     "require-dev": {
         "infection/infection": "^0.35",
-        "maglnet/composer-require-checker": "^4.1",
         "php-forge/coding-standard": "^0.4",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan-phpunit": "^2.0",
