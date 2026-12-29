@@ -54,7 +54,10 @@ composer ecs
 
 Verify that runtime dependencies are correctly declared in `composer.json`.
 
+CI installs Composer Require Checker as a separate tool. Install it once to run the check locally.
+
 ```bash
+composer global require maglnet/composer-require-checker
 composer check-dependencies
 ```
 
