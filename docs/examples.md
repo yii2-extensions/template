@@ -10,9 +10,7 @@ Describe what the example shows.
 ```php
 use yii\template\Example;
 
-$example = new Example();
-
-echo $example->getExample(true) ? 'Legacy mode' : 'Default mode';
+echo new Example()->getExample(true) ? 'Legacy mode' : 'Default mode';
 ```
 
 [Back to documentation](../README.md#documentation)

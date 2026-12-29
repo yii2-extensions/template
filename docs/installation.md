@@ -2,7 +2,7 @@
 
 ## System requirements
 
-- [`PHP`](https://www.php.net/downloads) 8.3 or higher.
+- [`PHP`](https://www.php.net/downloads) 8.4 or higher.
 - [`Composer`](https://getcomposer.org/download/) for dependency management.
 - [`Yii2`](https://github.com/yiisoft/yii2/tree/22.0) 22.0 development branch.
 
