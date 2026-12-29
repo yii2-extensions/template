@@ -52,9 +52,7 @@ Describe how to use your extension in a basic way.
 ```php
 use yii\template\Example;
 
-$example = new Example();
-
-$legacy = $example->getExample(true);
+$legacy = new Example()->getExample(true);
 ```
 
 ## Documentation
@@ -84,7 +82,7 @@ The hosted documentation covers Yii 22.0. If it does not match the installed rev
 
 ## Package information
 
-[![PHP](https://img.shields.io/badge/%3E%3D8.3-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/releases/8.3/en.php)
+[![PHP](https://img.shields.io/badge/%3E%3D8.4-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/releases/8.4/en.php)
 [![Yii 22.0.x](https://img.shields.io/badge/22.0.x-0073AA.svg?style=for-the-badge&logo=yii&logoColor=white)](https://github.com/yiisoft/yii2/tree/22.0)
 
 ## Project status
